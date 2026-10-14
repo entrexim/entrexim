@@ -1,6 +1,6 @@
 # Hii, This is Aashish
 
-### A passionate developer
+### developer
 
 - 🌱 I'm currently learning **advance js**
 
