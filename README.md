@@ -1,6 +1,6 @@
 # Hii, This is Aashish
 
-### developer
+### Developer
 Currently working with NODE JS
 - 📫 How to reach me **deepspace580@gmail.com**
 
