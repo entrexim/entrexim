@@ -1,7 +1,7 @@
 # Hii, This is Aashish Kumar Singh
 
 ### Developer
-Currently working with NODE JS
+Currently working with NODE JS, REACT JS, DSA
 - 📫 How to reach me **deepspace580@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
